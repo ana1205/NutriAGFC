@@ -1,0 +1,229 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2ff;
+    padding:30px;
+    color:#1e293b;
+
+}
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+
+}
+
+header{
+
+    background:white;
+    padding:20px 30px;
+
+    border-radius:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:30px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+
+}
+
+header h1{
+
+    color:#b45ed6;
+    font-size:35px;
+
+}
+
+.user-info{
+
+    display:flex;
+    gap:15px;
+    align-items:center;
+
+}
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+
+}
+
+.card h2{
+
+    margin-bottom:20px;
+    color:#490e80;
+
+}
+
+form{
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+
+}
+
+input,
+select,
+textarea{
+
+    padding:14px;
+    border-radius:10px;
+    border:1px solid #cbd5e1;
+
+}
+
+textarea{
+
+    resize:none;
+    min-height:100px;
+
+}
+
+button{
+
+    padding:14px;
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.03);
+
+}
+
+#guardarBtn{
+
+    background:#12bebe;
+    color:white;
+
+}
+
+.btn-secundario{
+
+    background:#0c53b6;
+    color:white;
+
+}
+
+.btn-editar{
+
+    background:#e91919;
+    color:white;
+
+}
+
+.botones{
+
+    display:flex;
+    gap:10px;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#985dcf;
+    color:white;
+
+}
+
+th,
+td{
+
+    padding:15px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+
+}
+
+tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+#mensaje{
+
+    margin-top:15px;
+    color:#16a34a;
+    font-weight:bold;
+
+}
+
+.normal{
+
+    color:green;
+    font-weight:bold;
+
+}
+
+.sobrepeso{
+
+    color:rgb(219, 44, 44);
+    font-weight:bold;
+
+}
+
+.obesidad{
+
+    color:red;
+    font-weight:bold;
+
+}
+
+.bajo{
+
+    color:#8356d6;
+    font-weight:bold;
+
+}
+
+#historial{
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+.consulta{
+
+    background:#f8fafc;
+    padding:20px;
+    border-radius:12px;
+
+    border-left:6px solid #32c2bb;
+
+}
